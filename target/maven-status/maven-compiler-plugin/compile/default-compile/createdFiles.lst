@@ -1,0 +1,10 @@
+Pages\Branches.class
+Pages\UnemploymentCalculatorPage.class
+Pages\InsuranceFeesPage.class
+org\example\Main.class
+Pages\UnemploymentPage.class
+Pages\BtlBasePage.class
+Pages\Menu.class
+Pages\InsuranceCalculatorPage.class
+Pages\BasePage.class
+Pages\HomePage.class
